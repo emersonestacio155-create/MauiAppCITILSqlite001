@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppCITILSqlite001.CategoriasPage"
+             Title="CategoriasPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+            <Entry x:Name="txtId" Placeholder="ID" IsReadOnly="True" />
+            <Entry x:Name="txtNombre" Placeholder="Nombre" />
+            <Entry x:Name="txtDescripcion" Placeholder="Descripción" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Insertar" Clicked="cmdInsertar_Clicked" />
+                <Button Text="Actualizar" Clicked="cmdActualizar_Clicked" />
+            </HorizontalStackLayout>
+
+            <CollectionView x:Name="lstProductos">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <VerticalStackLayout Padding="8">
+                            <Label Text="{Binding Nombre}" FontAttributes="Bold" />
+                            <Label Text="{Binding Descripcion}" />
+                        </VerticalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppCITILSqlite001.ProductosPage"
+             Title="ProductosPage">
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Entry x:Name="txtId" Placeholder="ID" IsReadOnly="True" />
+        <Entry x:Name="txtNombre" Placeholder="Nombre" />
+        <Entry x:Name="txtDescripcion" Placeholder="Descripción" />
+        <Entry x:Name="txtPrecio" Placeholder="Precio" Keyboard="Numeric" />
+        <Entry x:Name="txtStock" Placeholder="Stock" Keyboard="Numeric" />
+        <Picker x:Name="pickerCategoria"
+                Title="Seleccione una categoría"
+                ItemDisplayBinding="{Binding Nombre}" />
+        <Button Text="Consultar" Clicked="cmdConsultar_Clicked" />
+    </VerticalStackLayout>
+</ContentPage>
